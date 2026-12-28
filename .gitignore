@@ -1,0 +1,85 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+
+# ==============================
+# IDE and editor files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Python tools and testing
+# ==============================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+
+# ==============================
+# Uploaded documents and generated data
+# ==============================
+uploads/
+data/
+*.pdf
+*.docx
+
+# ==============================
+# Vector database (for future RAG)
+# ==============================
+chroma_db/
+.chroma/
+
+# ==============================
+# Streamlit
+# ==============================
+.streamlit/cache/
+
+# ==============================
+# Docker
+# ==============================
+*.tar
+
+# ==============================
+# Node (if any old React files remain)
+# ==============================
+node_modules/
+dist/
