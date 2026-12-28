@@ -65,100 +65,124 @@ VakeelContractFastAPI/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+```
 
 ---
 
-⚙️ Installation and Setup
+## ⚙️ Installation and Setup
 
-1. Clone the Repository
-```
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/charuljain02/VakeelContractFastAPI.git
 cd VakeelContractFastAPI
 ```
 
-2. Create a Virtual Environment
-```
+### 2. Create a Virtual Environment
+
+```bash
 python -m venv venv
 ```
 
+**Activate on Windows PowerShell:**
 
-Activate on Windows PowerShell:
-```
+```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-3. Install Dependencies
-Using uv:
-```
+### 3. Install Dependencies
+
+**Using uv:**
+
+```bash
 uv pip install -r requirements.txt
 ```
 
-Alternatively:
-```
+**Alternatively:**
+
+```bash
 pip install -r requirements.txt
 ```
 
-4. Configure Environment Variables
-Create a .env file in the project root.
-```
+### 4. Configure Environment Variables
+
+Create a `.env` file in the project root.
+
+```env
 GEMINI_API_KEY=your_gemini_api_key
 MONGO_URI=your_mongodb_connection_string
 ```
 
-Use the exact variable names configured in app/config.py.
+Use the exact variable names configured in `app/config.py`.
 
-Never commit your .env file or expose API credentials.
-5. Start MongoDB
-Using Docker Compose:
-```
+Never commit your `.env` file or expose API credentials.
+
+### 5. Start MongoDB
+
+**Using Docker Compose:**
+
+```bash
 docker compose up -d
 ```
 
 Ensure your MongoDB credentials and connection string match your application configuration.
-6. Run the FastAPI Backend
-```
+
+### 6. Run the FastAPI Backend
+
+```bash
 python -m fastapi dev app/main.py
 ```
 
-Backend:
-```
+**Backend:**
+
+```text
 http://127.0.0.1:8000
 ```
-Swagger API Documentation:
-```
+
+**Swagger API Documentation:**
+
+```text
 http://127.0.0.1:8000/docs
 ```
 
-7. Run the Streamlit Frontend
+### 7. Run the Streamlit Frontend
+
 Open another terminal and execute:
-```
+
+```bash
 streamlit run frontend/streamlit_app.py
 ```
 
-Frontend:
-```
+**Frontend:**
+
+```text
 http://localhost:8501
 ```
 
 ---
 
-🔗 API Endpoints
-Contract Management
-Method	Endpoint	Description
-```
-POST	/contracts/upload	Upload and process a contract
-GET	/contracts/	Retrieve all contracts
-GET	/contracts/{contract_id}	Retrieve a specific contract
-Contract Analysis
-Method	Endpoint	Description
-POST	/analysis/analyse/{contract_id}	Analyze a contract using Gemini
-GET	/analysis/	Retrieve all analysis records
-GET	/analysis/{analysis_id}	Retrieve a specific analysis
-GET	/analysis/contract/{contract_id}	Retrieve analysis records for a contract
-```
+## 🔗 API Endpoints
+
+### Contract Management
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/contracts/upload` | Upload and process a contract |
+| GET | `/contracts/` | Retrieve all contracts |
+| GET | `/contracts/{contract_id}` | Retrieve a specific contract |
+
+### Contract Analysis
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/analysis/analyse/{contract_id}` | Analyze a contract using Gemini |
+| GET | `/analysis/` | Retrieve all analysis records |
+| GET | `/analysis/{analysis_id}` | Retrieve a specific analysis |
+| GET | `/analysis/contract/{contract_id}` | Retrieve analysis records for a contract |
 
 ---
-🔄 Application Workflow
+
+## 🔄 Application Workflow
 
 1. Upload a PDF or TXT contract.
 2. Validate and process the uploaded document.
@@ -171,7 +195,9 @@ GET	/analysis/contract/{contract_id}	Retrieve analysis records for a contract
 9. Store and retrieve the generated analysis.
 
 ---
-🚀 Future Enhancements
+
+## 🚀 Future Enhancements
+
 - Retrieval-Augmented Generation (RAG).
 - Semantic search across contract documents.
 - Context-aware contract question answering.
@@ -179,22 +205,31 @@ GET	/analysis/contract/{contract_id}	Retrieve analysis records for a contract
 - Enhanced risk visualization.
 - User authentication and role-based access control.
 - Cloud deployment and monitoring.
+
 ---
-🔐 Security
+
+## 🔐 Security
+
 - Store API keys and database credentials in environment variables.
-- Keep .env and confidential documents out of version control.
+- Keep `.env` and confidential documents out of version control.
 - Validate uploaded file types and sizes.
 - Secure database authentication and network access.
+
 ---
 
-⚠️ Disclaimer
+## ⚠️ Disclaimer
+
 Vakeel provides AI-generated contract insights for informational purposes only. It does not replace professional legal advice or review by a qualified lawyer.
----
-👩‍💻 Author
-Charul Jain
 
-B.Tech Computer Science and Engineering
+---
+
+## 👩‍💻 Author
+
+**Charul Jain**
+
+B.Tech Computer Science and Engineering  
 JECRC Foundation
 
-- GitHub: @charuljain02
+- GitHub: [@charuljain02](https://github.com/charuljain02)
+
 ---
